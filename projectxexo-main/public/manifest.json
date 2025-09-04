@@ -1,0 +1,9 @@
+{
+  "name": "FinBoard - Finance Dashboard",
+  "short_name": "FinBoard",
+  "description": "A customizable finance dashboard with real-time data",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6"
+}
